@@ -25,7 +25,5 @@ Detectado al armar esta base. **No se modificó ningún archivo del curso.** Lo 
 - [ ] `mm_mutation/setup.cfg`: `tests_dir=tests_funclibs.py`, el archivo es `test_funclibs.py`.
 - [ ] `requirements.txt` ya incluye lo que usan las clases; no incluye lo que solo usan presentaciones de estudiantes (Ray, Spark, Modin, Luigi, Airflow, hvPlot, wfuzz).
 - [ ] Probar las slides con las versiones nuevas, sobre todo `mutmut` 3 (config de `mm_mutation/`) y `pandas` 3.
-- [ ] Nombres con errata: carpeta `ccoveraqe/`, `requeriments.txt`, `passwords.yxy` (el script de wfuzz pide `passwords.txt`).
 - [ ] `tools/slide_md2ipynb.py` declara licencia MIT; el repo es BSD-3.
-- [ ] Artefactos versionados que se podrían ignorar: `.DS_Store`, `clib1.o`, `cray.sqlite`, reportes y perfiles de cProfile/scalene.
-- [ ] `legacy/unidad1.5_python/oop.pdf` está sin versionar; las carpetas `clase03/` y `clase07/` están vacías.
+- [ ] `legacy/unidad1.5_python/oop.pdf` está sin versionar.

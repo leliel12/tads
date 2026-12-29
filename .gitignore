@@ -170,3 +170,11 @@ cython_debug/
 # PyPI configuration file
 .pypirc
 legacy/unidad4_optimizacion/fake_files/
+
+# Generados por las demos
+.DS_Store
+*.o
+mutants/
+_ipython-input-*-profile
+legacy/unidad2_calidad/06_profiling/scalene/*.html
+legacy/unidad2_calidad/06_profiling/scalene/*.json
