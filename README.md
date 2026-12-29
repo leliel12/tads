@@ -12,12 +12,9 @@ TADS se ofrece como [optativa](https://digesto.unc.edu.ar/handle/123456789/55951
 
 ## Cronograma 2027 🏫
 
-Del 8 de marzo al 18 de junio, lunes y miércoles, clases de 3 horas. Python es la línea principal.
-Quedan flexibles: lun 14/6, mié 16/6. El 24/3 es feriado.
-
 > Cronograma provisorio: falta el decreto oficial de feriados 2027 y revisar asuetos de la facultad.
 
-### Introducción
+### 1. Introducción
 
 | # | Fecha | Clase | Contenido | Slides |
 |---|---|---|---|---|
@@ -25,7 +22,7 @@ Quedan flexibles: lun 14/6, mié 16/6. El 24/3 es feriado.
 | 2 | mié 10/3 | Trabajar con agentes y *Spec Driven Development* | Especificar antes de implementar, dar contexto (`AGENTS.md`), revisar y verificar; BDD/Gherkin como especificación ejecutable | |
 | 3 | lun 15/3 | Trabajo integrador | Presentación del problema a implementar y de cómo se va a estudiar el proceso | |
 
-### Python como caso de diseño
+### 2. Python como caso de diseño
 
 | # | Fecha | Clase | Contenido | Slides |
 |---|---|---|---|---|
@@ -35,35 +32,35 @@ Quedan flexibles: lun 14/6, mié 16/6. El 24/3 es feriado.
 | 7 | mié 31/3 | Python: abstraer el control | Funciones de orden superior, generadores, decoradores, context managers | |
 | 8 | lun 5/4 | Python: metaprogramación y DSLs | `type`, metaclases, `__init_subclass__`; cómo funciona `sh` | |
 
-### Otras formas de expresar un problema
+### 3. Otras formas de expresar un problema
 
 | # | Fecha | Clase | Contenido | Slides |
 |---|---|---|---|---|
 | 9 | mié 7/4 | Orientación a objetos pura | Smalltalk/Pharo: todo es un objeto, mensajes, bloques, entorno vivo | |
 | 10 | lun 12/4 | Declarar en vez de ordenar | Pattern matching, programación lógica (Prolog), parser combinators | |
 
-### Diseño
+### 4. Verificación y entropía
 
 | # | Fecha | Clase | Contenido | Slides |
 |---|---|---|---|---|
-| 11 | mié 14/4 | Simplicidad | KISS, DRY, YAGNI, *worse is better* | |
-| 12 | lun 19/4 | Abrazar la estupidez | Ideas muy simples que resuelven un problema: Tetris, Final Fantasy (casos a precisar), rollback netcode | |
-| 13 | mié 21/4 | Heurísticas OO | Inmutabilidad, invariantes, lenguaje ubicuo, Null Object, Builder | |
-| 14 | lun 26/4 | Principios | SOLID, CUPID, GRASP | |
-| 15 | mié 28/4 | Patrones | Cuáles sobreviven en Python y cuáles se vuelven una función | |
-| 16 | lun 3/5 | Arquitectura | Capas y dependencias, MVC y familia, pipelines y DAGs; los grafos como forma de la solución con Dask (Ray, Spark, Modin, Luigi y Airflow se mencionan) | |
-| 17 | mié 5/5 | Taller con agentes | Avanzar el proyecto: especificar, diseñar y revisar lo que produce el agente | |
+| 11 | mié 14/4 | Calidad medible | Deuda técnica, code smells, linters, tipos, complejidad, acoplamiento y cohesión | |
+| 12 | lun 19/4 | Testing | pytest, fixtures, cobertura y sus límites, mutation testing | |
+| 13 | mié 21/4 | Que la máquina busque los casos | Property-based testing y fuzzing (genéticos como mención) | |
+| 14 | lun 26/4 | Entropía del software | Software como mecánica estadística: los tests definen el macroestado, `S = log W`, mutation testing como sonda, peso informativo de cada test, Yagua; caso FATS → feets | |
 
-### Verificación y entropía
+### 5. Diseño
 
 | # | Fecha | Clase | Contenido | Slides |
 |---|---|---|---|---|
-| 18 | lun 10/5 | Calidad medible | Deuda técnica, code smells, linters, tipos, complejidad, acoplamiento y cohesión | |
-| 19 | mié 12/5 | Testing | pytest, fixtures, cobertura y sus límites, mutation testing | |
-| 20 | lun 17/5 | Que la máquina busque los casos | Property-based testing y fuzzing (genéticos como mención) | |
-| 21 | mié 19/5 | Entropía del software | Software como mecánica estadística: los tests definen el macroestado, `S = log W`, mutation testing como sonda, peso informativo de cada test, Yagua; caso FATS → feets | |
+| 15 | mié 28/4 | Simplicidad | KISS, DRY, YAGNI, *worse is better* | |
+| 16 | lun 3/5 | Abrazar la estupidez | Ideas muy simples que resuelven un problema: Tetris, Final Fantasy (casos a precisar), rollback netcode | |
+| 17 | mié 5/5 | Heurísticas OO | Inmutabilidad, invariantes, lenguaje ubicuo, Null Object, Builder | |
+| 18 | lun 10/5 | Principios | SOLID, CUPID, GRASP | |
+| 19 | mié 12/5 | Patrones | Cuáles sobreviven en Python y cuáles se vuelven una función | |
+| 20 | lun 17/5 | Arquitectura | Capas y dependencias, MVC y familia, pipelines y DAGs; los grafos como forma de la solución con Dask (Ray, Spark, Modin, Luigi y Airflow se mencionan) | |
+| 21 | mié 19/5 | Taller con agentes | Avanzar el proyecto: especificar, diseñar y revisar lo que produce el agente | |
 
-### Rendimiento y sistemas
+### 6. Rendimiento y sistemas
 
 | # | Fecha | Clase | Contenido | Slides |
 |---|---|---|---|---|
@@ -108,6 +105,7 @@ Si van a validar el curso en otro programa doctoral que no sea del de FaMAF-UNC,
 Estos son los [editores o IDE](https://realpython.com/lessons/ides-vs-code-editors/) más populares en Python
 
 - [Vim/NeoVim con *fisa-vim-config*](https://vim.fisadev.com/).
+- [Fresh](https://getfresh.dev/)
 - [Emacs con Python mode](https://www.emacswiki.org/emacs/PythonProgrammingInEmacs).
 - [Sublime Text](https://www.sublimetext.com/).
 - [VisualStudio Code](https://code.visualstudio.com/) (hay que instalar extensiones para cada lenguaje).

@@ -13,8 +13,7 @@ El cronograma está en el [README](../README.md).
 Solo se mencionan Ray, Spark, Modin, Luigi y Airflow. Fuera: profundidad de genéticos y métricas avanzadas.
 
 ## Preguntas abiertas
-- Clase 12 del README: ¿qué mecanismo concreto de Tetris y de Final Fantasy se muestra?
-- ¿Conviene adelantar testing (clases 19–20) y entropía para usarlo desde el principio con agentes?
+- Clase 16 del README: ¿qué mecanismo concreto de Tetris y de Final Fantasy se muestra?
 - ¿Enseñar SDD antes del integrador o después de una primera entrega? Enseñarlo antes impide ver quién lo habría elegido solo.
 - Posgrado: ¿cómo se define y se sigue el problema de cada grupo, y en qué clases lo presentan?
 - ¿Siguen las exposiciones de estudiantes? Las clases 26–27 solo alcanzan para proyectos.
